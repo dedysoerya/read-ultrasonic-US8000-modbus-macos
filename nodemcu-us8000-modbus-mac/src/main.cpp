@@ -18,8 +18,6 @@ const char *ssid = "such a person";
 const char *password = "zidanedane";
 // const char *ssid = "Kombukei";
 // const char *password = "cobamisoa";
-// const char *ssid = "Mavens LT 2 2G";
-// const char *password = "adminmavens";
 
 const char *mqtt_server = "192.168.1.100";
 const char *userBroker = "admin";
